@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    
+    <title>About </title>
+</head>
+<body>
+    <link rel="stylesheet" href="about.html">
+    <link rel="stylesheet" href="contact.html">
+    <link rel="stylesheet" href="experience.html">
+    <link rel="stylesheet" href="index.html">
+    <link rel="stylesheet" href="navbar.html">
+    <link rel="stylesheet" href="about.html">
+
+    <style>
+    
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fafafa;
+            color: #1b132c;
+        }
+
+    
+        header {
+            background-color:  #1b132c;
+            padding: 20px 8%;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            color: rgb(253, 249, 249);
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 25px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: white;
+            font-size: 16px;
+        }
+
+        nav ul li a:hover {
+            color: #facc15;
+        }
+
+        .about {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 70px 8%;
+            gap: 40px;
+        }
+
+        .about-content {
+            flex: 1;
+        }
+
+        .about-content h1 {
+            font-size: 42px;
+            color: #172554;
+            margin-bottom: 20px;
+        }
+
+        .about-content p {
+            font-size: 17px;
+            line-height: 1.7;
+            margin-bottom: 15px;
+        }
+
+        .about-image {
+            flex: 1;
+        }
+
+        .about-image img {
+            width: 100%;
+            border-radius: 15px;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #172554;
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 10px;
+        }
+
+        .btn:hover {
+            background-color: #facc15;
+            color: #172554;
+        }
+
+        .mission {
+            display: flex;
+            gap: 25px;
+            padding: 40px 8%;
+        }
+
+        .mission-box {
+            flex: 1;
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+        }
+
+        .mission-box h2 {
+            color: #172554;
+            margin-bottom: 15px;
+        }
+
+        footer {
+            background-color: #172554;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            nav {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            nav ul {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .about {
+                flex-direction: column;
+            }
+
+            .mission {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <h2 class="logo">My Website</h2>
+
+            <ul>
+             
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="experience.html">Experience</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="skills.html">Skills</a></li>
+              
+                
+            </ul>
+        </nav>
+    </header>
+
+    <section class="about">
+
+        <div class="about-content">
+            <h1>About Us</h1>
+
+            <p>
+                Welcome to My Website! We are passionate
+                about providing quality services and
+                creating meaningful experiences for
+                our customers.
+            </p>
+
+            <p>
+                Our goal is to make a positive difference
+                through creativity, dedication and innovation.
+                We believe in excellence and customer satisfaction.
+            </p>
+
+            <a href="#" class="btn">Learn More</a>
+        </div>
+                
+        </div>
+
+    </section>
+
+    <section class="mission">
+
+        <div class="mission-box">
+            <h2>Our Mission</h2>
+            <p>
+                To provide excellent services and create
+                value for everyone we serve.
+            </p>
+        </div>
+
+        <div class="mission-box">
+            <h2>Our Vision</h2>
+            <p>
+                To become a trusted and recognized brand
+                known for quality and innovation.
+            </p>
+        </div>
+
+    </section>
+
+
+    <footer>
+        <p>&copy; 2026 MyWebsite. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>

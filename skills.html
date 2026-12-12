@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skills</title>
+</head>
+<body>
+
+    <style>
+
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+            color: #333;
+        }
+
+        header {
+            background-color: #172554;
+            padding: 20px 8%;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            color: white;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 25px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: white;
+            font-size: 16px;
+        }
+
+        nav ul li a:hover {
+            color: #facc15;
+        }
+
+        .heading {
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        .heading h1 {
+            font-size: 40px;
+            color: #172554;
+            margin-bottom: 15px;
+        }
+
+        .heading p {
+            color: #666;
+            font-size: 17px;
+        }
+
+        /* Skills Container */
+        .skills-container {
+            padding: 20px 8% 70px;
+        }
+
+        .skills-container h2 {
+            text-align: center;
+            color: #172554;
+            font-size: 28px;
+            margin-bottom: 30px;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .skill-box {
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+            transition: 0.3s;
+        }
+
+        .skill-box:hover {
+            transform: translateY(-5px);
+        }
+
+        .skill-box h3 {
+            color: #172554;
+            margin-bottom: 15px;
+        }
+
+        .skill-box p {
+            color: #666;
+            line-height: 1.6;
+        }
+
+        .progress {
+            background-color: #ddd;
+            height: 10px;
+            border-radius: 10px;
+            margin-top: 15px;
+            overflow: hidden;
+        }
+
+        .progress-bar {
+            background-color: #172554;
+            height: 100%;
+            border-radius: 10px;
+        }
+
+        .percentage {
+            display: block;
+            text-align: right;
+            margin-top: 8px;
+            color: #172554;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .personal-skills {
+            background-color: white;
+            padding: 40px 8%;
+            margin-bottom: 50px;
+        }
+
+        .personal-skills h2 {
+            text-align: center;
+            color: #172554;
+            margin-bottom: 25px;
+        }
+
+        .personal-skills ul {
+            max-width: 700px;
+            margin: auto;
+            line-height: 2.2;
+            list-style: none;
+        }
+
+        .personal-skills li::before {
+            content: "✔ ";
+            color: #172554;
+            font-weight: bold;
+        }
+
+        footer {
+            background-color: #172554;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        @media (max-width: 768px) {
+
+            nav {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            nav ul {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .skills-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .heading h1 {
+                font-size: 32px;
+            }
+        }
+
+        @media (max-width: 480px) {
+
+            .skills-grid {
+                grid-template-columns: 1fr;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <h2 class="logo">My Website</h2>
+
+            <ul>
+
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="experience.html">Experience</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                
+               
+           
+            </ul>
+        </nav>
+    </header>
+
+    <section class="heading">
+        <h1>My Skills</h1>
+
+        <p>
+            Here are some of the skills I have developed
+            and continue to improve.
+        </p>
+    </section>
+
+    <!-- Technical Skills -->
+    <section class="skills-container">
+
+        <h2>Technical Skills</h2>
+
+        <div class="skills-grid">
+
+            <div class="skill-box">
+                <h3>HTML</h3>
+                <p>Creating and structuring web pages.</p>
+
+                <div class="progress">
+                    <div class="progress-bar"
+                         style="width: 75%;"></div>
+                </div>
+
+                <span class="percentage">75%</span>
+            </div>
+
+            <div class="skill-box">
+                <h3>CSS</h3>
+                <p>Designing and styling attractive websites.</p>
+
+                <div class="progress">
+                    <div class="progress-bar"
+                         style="width: 65%;"></div>
+                </div>
+
+                <span class="percentage">65%</span>
+            </div>
+
+            <div class="skill-box">
+                <h3>JavaScript</h3>
+                <p>Learning interactive web development.</p>
+
+                <div class="progress">
+                    <div class="progress-bar"
+                         style="width: 30%;"></div>
+                </div>
+
+                <span class="percentage">30%</span>
+            </div>
+
+            <div class="skill-box">
+                <h3>Microsoft Office</h3>
+                <p>Working with Word, Excel and PowerPoint.</p>
+
+                <div class="progress">
+                    <div class="progress-bar"
+                         style="width: 70%;"></div>
+                </div>
+
+                <span class="percentage">70%</span>
+            </div>
+
+            <div class="skill-box">
+                <h3>Computer Skills</h3>
+                <p>Understanding computer operations and applications.</p>
+
+                <div class="progress">
+                    <div class="progress-bar"
+                         style="width: 75%;"></div>
+                </div>
+
+                <span class="percentage">75%</span>
+            </div>
+
+            <div class="skill-box">
+                <h3>Web Design</h3>
+                <p>Creating responsive and user-friendly websites.</p>
+
+                <div class="progress">
+                    <div class="progress-bar"
+                         style="width: 60%;"></div>
+                </div>
+
+                <span class="percentage">60%</span>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="personal-skills">
+
+        <h2>Personal Skills</h2>
+
+        <ul>
+            <li>Communication Skills</li>
+            <li>Teamwork and Collaboration</li>
+            <li>Problem Solving</li>
+            <li>Time Management</li>
+            <li>Creativity and Innovation</li>
+            <li>Leadership Skills</li>
+            <li>Willingness to Learn</li>
+        </ul>
+
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Bright Klenam. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
+
+</body>
+</html>
